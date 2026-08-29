@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "title": "FCRA Annual Return \u2014 Form FC-4",
+      "due": "2026-12-31",
+      "applies": "Associations registered or granted prior permission under FCRA, as applicable",
+      "filing": "FC-4 annual return for FY 2025-26",
+      "note": "Standard annual due date. Check the FCRA portal for any current notification or extension before filing.",
+      "source": "https://fcraonline.nic.in/",
+      "service": "fcra-fc4"
+    },
+    {
+      "title": "Form 10BD / Form 10BE",
+      "due": "2027-05-31",
+      "applies": "Specified institutions reporting eligible donations",
+      "filing": "File Form 10BD and issue Form 10BE for FY 2026-27",
+      "note": "Income Tax Department states 31 May immediately following the financial year.",
+      "source": "https://www.incometax.gov.in/iec/foportal/help/all-topics/statutory-forms/popular-form/form10bd-10be-faq",
+      "service": "form-10bd-10be"
+    },
+    {
+      "title": "GSTR-3B \u2014 Monthly filers (August 2026)",
+      "due": "2026-09-20",
+      "applies": "Normal taxpayers filing GSTR-3B monthly",
+      "filing": "GSTR-3B for August 2026",
+      "note": "GST Portal guidance states the 20th of the following month for monthly filers; verify extensions/notifications.",
+      "source": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+      "service": "gst-return-filing"
+    },
+    {
+      "title": "GSTR-3B \u2014 QRMP, Northeast states (Jul\u2013Sep 2026)",
+      "due": "2026-10-24",
+      "applies": "Eligible QRMP taxpayers in Nagaland and other Group-B states/UTs listed by GST",
+      "filing": "Quarterly GSTR-3B for Jul\u2013Sep 2026",
+      "note": "GST guidance generally provides the 24th for the listed states including Nagaland; verify any extension.",
+      "source": "https://tutorial.gst.gov.in/offlineutilities/returns/QRMP_Advisory.pdf",
+      "service": "gst-return-filing"
+    },
+    {
+      "title": "NGO Annual Compliance Review",
+      "due": "2027-03-31",
+      "applies": "NGOs, trusts, societies and Section 8 companies",
+      "filing": "Year-end books, vouchers, grant records and statutory readiness review",
+      "note": "Internal recommended checkpoint rather than a single statutory filing deadline.",
+      "source": "https://ngodarpan.gov.in/",
+      "service": "annual-ngo-compliance"
+    }
+  ]
+}

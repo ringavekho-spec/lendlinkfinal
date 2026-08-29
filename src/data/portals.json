@@ -1,0 +1,52 @@
+[
+  {
+    "name": "NGO Darpan",
+    "owner": "NITI Aayog",
+    "url": "https://ngodarpan.gov.in/"
+  },
+  {
+    "name": "e-Anudaan \u2014 Social Justice",
+    "owner": "Department of Social Justice & Empowerment",
+    "url": "https://grants-msje.gov.in/"
+  },
+  {
+    "name": "e-Anudaan \u2014 DEPWD",
+    "owner": "Department of Empowerment of Persons with Disabilities",
+    "url": "https://grants.depwd.gov.in/"
+  },
+  {
+    "name": "PFMS",
+    "owner": "Public Financial Management System",
+    "url": "https://pfms.nic.in/"
+  },
+  {
+    "name": "Income Tax e-Filing",
+    "owner": "Income Tax Department",
+    "url": "https://www.incometax.gov.in/"
+  },
+  {
+    "name": "FCRA Online",
+    "owner": "Ministry of Home Affairs",
+    "url": "https://fcraonline.nic.in/"
+  },
+  {
+    "name": "GST Portal",
+    "owner": "Goods and Services Tax",
+    "url": "https://www.gst.gov.in/"
+  },
+  {
+    "name": "MCA",
+    "owner": "Ministry of Corporate Affairs",
+    "url": "https://www.mca.gov.in/"
+  },
+  {
+    "name": "GeM",
+    "owner": "Government e-Marketplace",
+    "url": "https://gem.gov.in/"
+  },
+  {
+    "name": "Tribal Affairs NGO Grants",
+    "owner": "Ministry of Tribal Affairs",
+    "url": "https://ngo.tribal.gov.in/"
+  }
+]

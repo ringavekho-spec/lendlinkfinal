@@ -1,0 +1,50 @@
+[
+  {
+    "title": "12A / 80G Readiness",
+    "items": [
+      "Registration certificate / trust deed / MOA & rules",
+      "PAN of organisation",
+      "Governing body / trustee details",
+      "Activity note and supporting records",
+      "Financial statements / accounts as applicable",
+      "Bank details",
+      "Existing registration/approval orders, if any"
+    ]
+  },
+  {
+    "title": "NGO Darpan Readiness",
+    "items": [
+      "Organisation registration details",
+      "PAN",
+      "Office-bearer / trustee details",
+      "Contact information",
+      "Area of work and activity details",
+      "Supporting registration documents"
+    ]
+  },
+  {
+    "title": "FCRA Application Readiness",
+    "items": [
+      "Darpan ID",
+      "Aadhaar/PAN and key functionary information as required",
+      "Registration certificate / trust deed",
+      "Activity reports",
+      "Audited statements",
+      "Project/donor documentation for prior permission",
+      "FCRA account readiness where applicable"
+    ]
+  },
+  {
+    "title": "Grant / DPR Readiness",
+    "items": [
+      "Scheme guidelines and eligibility criteria",
+      "Organisation profile and statutory registrations",
+      "Problem statement / need assessment",
+      "Project location and beneficiary details",
+      "Implementation plan and timeline",
+      "Detailed budget and quotations/estimates where needed",
+      "Past experience and supporting evidence",
+      "Monitoring and sustainability plan"
+    ]
+  }
+]

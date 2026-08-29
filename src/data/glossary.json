@@ -1,0 +1,34 @@
+[
+  {
+    "term": "12AB",
+    "meaning": "Income-tax registration framework applicable to charitable/religious institutions in specified cases."
+  },
+  {
+    "term": "80G",
+    "meaning": "Income-tax approval enabling eligible donors to claim deduction subject to law."
+  },
+  {
+    "term": "CSR-1",
+    "meaning": "MCA form used by eligible implementing entities for CSR registration."
+  },
+  {
+    "term": "DPR",
+    "meaning": "Detailed Project Report describing need, design, implementation, budget and expected outcomes."
+  },
+  {
+    "term": "FCRA",
+    "meaning": "Foreign Contribution (Regulation) Act framework governing receipt/use of foreign contribution."
+  },
+  {
+    "term": "PFMS",
+    "meaning": "Public Financial Management System used across many government fund flows and reporting processes."
+  },
+  {
+    "term": "UC",
+    "meaning": "Utilisation Certificate certifying use of sanctioned funds in accordance with applicable requirements."
+  },
+  {
+    "term": "NGO Darpan",
+    "meaning": "NITI Aayog platform providing a Unique ID to eligible voluntary organisations/non-profits."
+  }
+]

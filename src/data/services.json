@@ -1,0 +1,611 @@
+[
+  {
+    "category": "NGO & Non-Profit",
+    "name": "NGO Registration",
+    "slug": "ngo-registration",
+    "short": "Registration pathway guidance for societies, trusts and Section 8 organisations.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Society Registration",
+    "slug": "society-registration",
+    "short": "End-to-end support for society formation, documentation and filing.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Public Charitable Trust Registration",
+    "slug": "trust-registration",
+    "short": "Trust deed preparation support and registration coordination.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Section 8 Company Registration",
+    "slug": "section-8-company-registration",
+    "short": "Company-law based non-profit incorporation and compliance support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "NGO Darpan Registration",
+    "slug": "ngo-darpan-registration",
+    "short": "NITI Aayog NGO Darpan profile registration, correction and update support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "12A / 12AB Registration",
+    "slug": "12a-12ab-registration",
+    "short": "Income-tax exemption registration and renewal assistance for eligible institutions.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "80G Registration",
+    "slug": "80g-registration",
+    "short": "80G approval and donor-compliance support for eligible organisations.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "CSR-1 Registration",
+    "slug": "csr-1-registration",
+    "short": "CSR implementing-agency registration and readiness support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "FCRA Registration",
+    "slug": "fcra-registration",
+    "short": "Application readiness, documentation and professional coordination for FCRA registration.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "FCRA Prior Permission",
+    "slug": "fcra-prior-permission",
+    "short": "Project/donor-specific prior-permission application support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "FCRA Renewal",
+    "slug": "fcra-renewal",
+    "short": "Renewal readiness and filing assistance for existing FCRA registrations.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "FCRA Annual Return (FC-4)",
+    "slug": "fcra-fc4",
+    "short": "Annual foreign-contribution return support and record review.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "NGO Audit Coordination",
+    "slug": "ngo-audit",
+    "short": "Audit preparation, schedules and coordination with qualified professionals.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "NGO Accounting & Bookkeeping",
+    "slug": "ngo-accounting",
+    "short": "Structured books, vouchers, ledgers and project-wise accounting support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "ITR-7 Filing",
+    "slug": "itr-7",
+    "short": "Income-tax return preparation support for trusts, societies and non-profits.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Form 10B / 10BB",
+    "slug": "form-10b-10bb",
+    "short": "Audit-report applicability review and filing coordination.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Form 10BD / 10BE",
+    "slug": "form-10bd-10be",
+    "short": "Donation statement and donor certificate compliance support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Annual NGO Compliance",
+    "slug": "annual-ngo-compliance",
+    "short": "A consolidated annual compliance and filing support service.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Society Renewal & Amendments",
+    "slug": "society-renewal-amendments",
+    "short": "Renewals, office-bearer changes, address/object amendments and related filings.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Trust Amendments & Governance",
+    "slug": "trust-amendments",
+    "short": "Trust deed/governance documentation support where legally permissible.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Section 8 Annual Compliance",
+    "slug": "section-8-annual-compliance",
+    "short": "MCA, tax and governance compliance coordination for Section 8 companies.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "PFMS Registration & EAT Support",
+    "slug": "pfms-support",
+    "short": "PFMS registration, mapping and expenditure-entry guidance for grant-funded projects.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "e-Anudaan Registration & Filing",
+    "slug": "e-anudaan",
+    "short": "Registration, profile readiness and proposal filing support on e-Anudaan.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Utilisation Certificate Support",
+    "slug": "utilisation-certificate",
+    "short": "UC preparation support aligned with sanction terms and supporting records.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Grant Compliance & Reporting",
+    "slug": "grant-compliance-reporting",
+    "short": "Post-sanction financial and activity reporting support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "Annual Report Preparation",
+    "slug": "annual-report-preparation",
+    "short": "Professional annual reports combining activities, outcomes and financial highlights.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "NGO Profile & Institutional Profile",
+    "slug": "ngo-profile",
+    "short": "Professional organisational profiles for grants, CSR and partnerships.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "National Trust Registration Support",
+    "slug": "national-trust-registration",
+    "short": "Registration/documentation assistance for eligible disability-sector organisations.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "NGO Policies & Governance Documents",
+    "slug": "ngo-policies",
+    "short": "HR, finance, procurement, safeguarding and conflict-of-interest policy drafting support.",
+    "bullets": []
+  },
+  {
+    "category": "NGO & Non-Profit",
+    "name": "NGO Closure / Dissolution Support",
+    "slug": "ngo-closure-dissolution",
+    "short": "Documentation and professional coordination for closure/dissolution where applicable.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Government Grant Opportunity Identification",
+    "slug": "grant-opportunity-identification",
+    "short": "Research and screening of relevant government grant opportunities.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Grant Eligibility Assessment",
+    "slug": "grant-eligibility-assessment",
+    "short": "Scheme-specific eligibility and readiness review before application.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Detailed Project Report (DPR)",
+    "slug": "dpr-preparation",
+    "short": "Structured DPRs with rationale, activities, outputs, budget and implementation plan.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Project Proposal Preparation",
+    "slug": "project-proposal",
+    "short": "Professional grant/project proposals tailored to scheme guidelines.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Concept Note Preparation",
+    "slug": "concept-note",
+    "short": "Concise concept notes for donors, CSR and government programmes.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Project Budget & Financial Projections",
+    "slug": "project-budget",
+    "short": "Activity-based budgets, cost estimates and financial projections.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "CSR Proposal Preparation",
+    "slug": "csr-proposal",
+    "short": "CSR-aligned proposals, budgets and implementation documentation.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Livelihood Project DPR",
+    "slug": "livelihood-dpr",
+    "short": "DPRs for livelihoods, SHGs, enterprise, skill and community development.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Agriculture & Allied Project DPR",
+    "slug": "agriculture-dpr",
+    "short": "Agriculture, horticulture, livestock, beekeeping and allied-sector project documentation.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Infrastructure Project DPR",
+    "slug": "infrastructure-dpr",
+    "short": "Project notes and DPRs for community and institutional infrastructure.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Education & Health Project Proposal",
+    "slug": "education-health-proposal",
+    "short": "Programme design and proposal support for education and health interventions.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Monitoring & Evaluation Framework",
+    "slug": "monitoring-evaluation",
+    "short": "Logical frameworks, indicators, outputs, outcomes and monitoring plans.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Post-Sanction Documentation",
+    "slug": "post-sanction-documentation",
+    "short": "Sanction-condition review, agreements, reporting schedules and implementation records.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Grant Utilisation & Donor Reporting",
+    "slug": "grant-utilisation-reporting",
+    "short": "Financial utilisation, narrative progress and donor reporting support.",
+    "bullets": []
+  },
+  {
+    "category": "Grants & DPR",
+    "name": "Tender / GeM Readiness",
+    "slug": "tender-gem-readiness",
+    "short": "Documentation readiness for eligible tenders, GeM and institutional procurement opportunities.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "Income Tax Return Filing",
+    "slug": "income-tax-return",
+    "short": "ITR preparation and filing support for individuals and entities.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "GST Registration",
+    "slug": "gst-registration",
+    "short": "GST registration assistance and documentation review.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "GST Return Filing",
+    "slug": "gst-return-filing",
+    "short": "Periodic GST return preparation and compliance support.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "GST Cancellation / Amendment",
+    "slug": "gst-cancellation-amendment",
+    "short": "GST cancellation, amendment and profile-change assistance.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "TDS Return Filing",
+    "slug": "tds-return-filing",
+    "short": "Quarterly TDS statement preparation and compliance support.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "PAN / TAN Services",
+    "slug": "pan-tan",
+    "short": "PAN/TAN application, correction and related assistance.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "Tax Audit Coordination",
+    "slug": "tax-audit",
+    "short": "Books and schedules preparation with qualified tax-audit coordination.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "Bookkeeping & Accounting",
+    "slug": "bookkeeping-accounting",
+    "short": "Monthly accounting, reconciliations and financial record maintenance.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "Tax Notice Reply Support",
+    "slug": "tax-notice-reply",
+    "short": "Document preparation and professional coordination for tax notices and responses.",
+    "bullets": []
+  },
+  {
+    "category": "Tax, GST & Accounting",
+    "name": "Payroll & Employer Compliance",
+    "slug": "payroll-employer-compliance",
+    "short": "Payroll records and statutory employer-compliance support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Private Limited Company Registration",
+    "slug": "private-limited-company",
+    "short": "Company incorporation and startup documentation support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "LLP Registration",
+    "slug": "llp-registration",
+    "short": "Limited Liability Partnership incorporation support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "OPC Registration",
+    "slug": "opc-registration",
+    "short": "One Person Company incorporation and compliance support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Partnership Firm Registration",
+    "slug": "partnership-registration",
+    "short": "Partnership deed and registration assistance.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Proprietorship Setup",
+    "slug": "proprietorship-setup",
+    "short": "Basic registration and compliance setup for sole proprietors.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "MSME / Udyam Registration",
+    "slug": "udyam-registration",
+    "short": "Udyam registration and profile update assistance.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Startup India Recognition",
+    "slug": "startup-india",
+    "short": "Startup India recognition documentation and filing support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "ROC / MCA Annual Compliance",
+    "slug": "roc-mca-compliance",
+    "short": "Annual filings and corporate compliance coordination.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Director Appointment / Removal",
+    "slug": "director-changes",
+    "short": "MCA documentation support for director changes.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Registered Office Change",
+    "slug": "registered-office-change",
+    "short": "Company registered-office change filing support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Company Name Change",
+    "slug": "company-name-change",
+    "short": "Name availability, approvals and MCA filing support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Object Clause Amendment",
+    "slug": "object-clause-amendment",
+    "short": "MOA object-clause amendment documentation and filing support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Company Closure / Strike-Off",
+    "slug": "company-closure",
+    "short": "Strike-off and closure documentation support where eligible.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Digital Signature Certificate (DSC)",
+    "slug": "dsc",
+    "short": "DSC procurement/renewal coordination for filings and tenders.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Import Export Code (IEC)",
+    "slug": "iec-registration",
+    "short": "IEC registration and update assistance for eligible businesses.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "FSSAI Registration / Licence",
+    "slug": "fssai",
+    "short": "Food business registration/licence documentation support.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "EPFO / ESIC Registration",
+    "slug": "epfo-esic",
+    "short": "Employer registration support for applicable establishments.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Professional Tax / Local Registrations",
+    "slug": "professional-tax-local",
+    "short": "State/local registration support where applicable.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "Trade / Shop & Establishment Licence",
+    "slug": "trade-shop-license",
+    "short": "Local trade and establishment registration assistance.",
+    "bullets": []
+  },
+  {
+    "category": "Business & Corporate",
+    "name": "ISO Certification Assistance",
+    "slug": "iso-assistance",
+    "short": "Documentation and coordination support for ISO certification through appropriate certification providers.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Affidavit & Declaration Drafting",
+    "slug": "affidavit-declaration",
+    "short": "Drafting support for affidavits, declarations and sworn statements.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Name Change & Gazette Assistance",
+    "slug": "name-change-gazette",
+    "short": "Name-change documentation and Gazette publication process support.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Agreement & MOU Drafting",
+    "slug": "agreement-mou",
+    "short": "Commercial, institutional and partnership agreement drafting support.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Legal Notice & Reply Drafting",
+    "slug": "legal-notice-reply",
+    "short": "Non-litigation legal notice/reply drafting through advocate network.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Deed Drafting",
+    "slug": "deed-drafting",
+    "short": "Trust, partnership and other deed drafting support through professionals.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Document Review",
+    "slug": "document-review",
+    "short": "Professional review of compliance, agreement and application documents.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "RTI Drafting Assistance",
+    "slug": "rti-drafting",
+    "short": "Right to Information application drafting support.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Consumer Complaint Drafting",
+    "slug": "consumer-complaint",
+    "short": "Consumer grievance and complaint drafting assistance.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Trademark Registration",
+    "slug": "trademark-registration",
+    "short": "Trademark application and filing support.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Trademark Renewal / Objection Support",
+    "slug": "trademark-renewal-objection",
+    "short": "Renewal, objection-response and related coordination.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Copyright Registration",
+    "slug": "copyright-registration",
+    "short": "Copyright registration assistance for eligible works.",
+    "bullets": []
+  },
+  {
+    "category": "Legal, Documentation & IP",
+    "name": "Design / Patent Coordination",
+    "slug": "design-patent",
+    "short": "Professional coordination for design and patent-related filing support.",
+    "bullets": []
+  }
+]

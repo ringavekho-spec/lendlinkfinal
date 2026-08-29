@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Form 10A",
+    "description": "Application/intimation for registration/provisional registration/approval of charitable or religious institutions."
+  },
+  {
+    "name": "Form 10AB",
+    "description": "Application for registration/approval in specified renewal/conversion circumstances."
+  },
+  {
+    "name": "Form 10B",
+    "description": "Audit report for specified charitable/religious institutions where applicable."
+  },
+  {
+    "name": "Form 10BB",
+    "description": "Audit report for specified charitable/religious institutions where applicable."
+  },
+  {
+    "name": "Form 10BD",
+    "description": "Statement of donations received by specified institutions."
+  },
+  {
+    "name": "Form 10BE",
+    "description": "Donation certificate issued to donors after Form 10BD filing."
+  },
+  {
+    "name": "ITR-7",
+    "description": "Income-tax return form used by persons including eligible trusts/institutions in specified circumstances."
+  },
+  {
+    "name": "FC-3A",
+    "description": "FCRA registration application."
+  },
+  {
+    "name": "FC-3B",
+    "description": "FCRA prior permission application."
+  },
+  {
+    "name": "FC-4",
+    "description": "FCRA annual return."
+  },
+  {
+    "name": "CSR-1",
+    "description": "Registration of eligible entities intending to undertake CSR activities on behalf of companies."
+  },
+  {
+    "name": "GSTR-1",
+    "description": "Statement of outward supplies under GST."
+  },
+  {
+    "name": "GSTR-3B",
+    "description": "Summary GST return for applicable taxpayers."
+  }
+]
