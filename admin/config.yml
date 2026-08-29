@@ -1,0 +1,68 @@
+backend:
+  name: github
+  repo: ringavekho-spec/lendlink
+  branch: main
+  use_graphql: true
+
+media_folder: "public/assets/uploads"
+public_folder: "/assets/uploads"
+site_url: "https://lendlink.in"
+display_url: "https://lendlink.in"
+logo_url: "https://lendlink.in/assets/logo.svg"
+
+collections:
+  - name: "blog"
+    label: "Knowledge Hub Articles"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "SEO Description", name: "description", widget: "text"}
+      - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", time_format: false}
+      - {label: "Last Updated", name: "updated", widget: "datetime", format: "YYYY-MM-DD", time_format: false}
+      - {label: "Author", name: "author", widget: "string", default: "LendLink Editorial Team"}
+      - {label: "Official Source URL", name: "source", widget: "string", required: false}
+      - {label: "Body", name: "body", widget: "markdown"}
+  - name: "grants"
+    label: "Grant Opportunities"
+    files:
+      - label: "Grant Opportunities Data"
+        name: "grant_opportunities"
+        file: "src/data/grants.json"
+        format: "json"
+        fields:
+          - label: "Opportunities"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Department", name: "department", widget: "string"}
+              - {label: "Status", name: "status", widget: "string"}
+              - {label: "Deadline", name: "deadline", widget: "string"}
+              - {label: "Eligible Applicants", name: "eligible", widget: "text"}
+              - {label: "Sector", name: "sector", widget: "string"}
+              - {label: "Coverage", name: "coverage", widget: "string"}
+              - {label: "Summary", name: "summary", widget: "text"}
+              - {label: "Official Source", name: "source", widget: "string"}
+  - name: "calendar"
+    label: "Compliance Calendar"
+    files:
+      - label: "Compliance Calendar Data"
+        name: "calendar_entries"
+        file: "src/data/calendar.json"
+        format: "json"
+        fields:
+          - label: "Entries"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "Compliance", name: "title", widget: "string"}
+              - {label: "Due Date", name: "due", widget: "datetime", format: "YYYY-MM-DD", time_format: false}
+              - {label: "Applies To", name: "applies", widget: "text"}
+              - {label: "Filing / Action", name: "filing", widget: "text"}
+              - {label: "Note", name: "note", widget: "text"}
+              - {label: "Official Source", name: "source", widget: "string"}
+              - {label: "Related Service Slug", name: "service", widget: "string"}
